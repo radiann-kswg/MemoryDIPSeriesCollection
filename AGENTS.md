@@ -59,7 +59,7 @@ python -m unittest discover -s scripts
 
 ## レア度
 
-区分と水準は 7400SeriesCollection と同じ 10 区分。査定の前は空文字 `""` にする。進め方は [docs/rarity.md](docs/rarity.md)。
+区分と水準は 7400SeriesCollection と同じ 11 区分。一部の人だけが入手できる LU と、世界的に誰も入手できない廃盤 XU を区別する。査定の前は空文字 `""` にする。進め方は [docs/rarity.md](docs/rarity.md)。
 
 ## Code Review Rules
 
