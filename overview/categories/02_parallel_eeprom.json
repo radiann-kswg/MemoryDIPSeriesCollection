@@ -1,0 +1,13 @@
+[
+  {
+    "PartNumber": "28C64",
+    "Category": "02_parallel_eeprom",
+    "isDIP": true,
+    "Description": "8K × 8 parallel EEPROM (64 Kbit)",
+    "Description_JP": "8K語 × 8ビットの並列EEPROM（64 Kbit）",
+    "Rarity": "",
+    "Units": 1,
+    "Pins": 28,
+    "Verified": true
+  }
+]

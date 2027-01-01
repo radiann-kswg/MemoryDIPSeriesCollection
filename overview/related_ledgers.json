@@ -1,0 +1,32 @@
+[
+  {
+    "Repository": "https://github.com/radiann-kswg/7400SeriesCollection",
+    "Role": "74 系番号の RAM・ROM・FIFO の正本（12_memory_storage の分類）",
+    "Parts": [
+      "74x89",
+      "74x189",
+      "74x219",
+      "74x289"
+    ],
+    "Shared": []
+  },
+  {
+    "Repository": "https://github.com/radiann-kswg/VariousDIPSeriesCollection",
+    "Role": "汎用 DIP のメモリ（12_memory_storage）。Shared は両方の台帳に載る番号",
+    "Parts": [
+      "6116",
+      "HM65728B"
+    ],
+    "Shared": [
+      "6264",
+      "62256",
+      "27C010",
+      "27C020",
+      "27C040",
+      "27C080",
+      "27C128",
+      "27C256",
+      "27C512"
+    ]
+  }
+]
