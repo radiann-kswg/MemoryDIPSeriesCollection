@@ -4,6 +4,8 @@
 
 **自作 CPU の主要パーツとしての記憶器 DIP IC の台帳。** SRAM、EEPROM、EPROM、Flash、DRAM など、自作 CPU のプログラムやデータを置く記憶器の DIP IC が対象です。機能、メーカー資料で確かめた実型番と外形、回路の中身を、同じ番号でつなぎます。**[型番一覧を開く](usage/index.md)**
 
+![汎用型番 28C64 から、型番一覧・型番の頁・外形の照合手順・資料の記録・ほかの台帳との相互参照・動かし方を読む structures/ の 6 つへ、同じ型番でたどれる。分類・一覧・型番の頁は overview/ の公開マスターから生成する](docs/design/images/collection_features.png)
+
 ## どこから調べるか
 
 | 目的 | 入口 |
@@ -32,6 +34,10 @@
 全型番の機能と外形を、メーカー資料で照合しました。照合は代表品についての記録で、所持・実機動作・他社製品との互換性は含みません。レア度は10型番に付いています。28C64 は暫定判定です。
 
 ## 型番の読み方
+
+![型番の前半が種類、後ろの数字が容量を表す。62 は SRAM、27C は EPROM、28C は並列 EEPROM。64・128・256・512 は Kbit、010・020・040・080 は 1・2・4・8 Mbit で、1 語は 8 ビット、語の数が 2 倍になるごとに番地の線が 13 本から 20 本まで 1 本ずつ増える。この台帳では 512 までが DIP 28 ピン、010 からが DIP 32 ピン](docs/design/images/part_number.png)
+
+[図の読み方と出典](docs/design/images/README.md)
 
 | 汎用型番 | 用途 | 照合した実型番の例 |
 |---|---|---|
@@ -81,4 +87,4 @@ python -m unittest discover -s scripts
 
 ## ライセンス
 
-リポジトリ本体は [MIT License](LICENSE)。`SOUL.md`（会話用のロールプレイプロンプト）は対象外で、条件は [ROLEPLAY-LICENSE.md](ROLEPLAY-LICENSE.md) にあります。ラストラステクニカ・インストゥルメントのロゴ（[`docs/brand/`](docs/brand/README.md)）も対象外で、[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ja) で提供します。
+リポジトリ本体は [MIT License](LICENSE)。`SOUL.md`（会話用のロールプレイプロンプト）は対象外で、条件は [ROLEPLAY-LICENSE.md](ROLEPLAY-LICENSE.md) にあります。ラストラステクニカ・インストゥルメントのロゴ（[`docs/brand/`](docs/brand/README.md)）も対象外で、[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ja) で提供します。概要の図の書体（マルミーニャ・でんきチップ・ヘッドアップデイジー）は SIL OFL 1.1 で、画像に描いただけです。フォントのファイルは含みません。

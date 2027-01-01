@@ -19,4 +19,4 @@
 
 - 28C64 のレア度の査定。ほかの 9 型番は [VariousDIPSeriesCollection から移した判定](2027-01-01_moved-from-various.md)。
 - 空の分類（29F 系・24C 系・25 系・DRAM）への追加。
-- README と型番の読み方の図。
+- README と型番の読み方の図 → 追加した（[記録](2027-01-01_readme-figures.md)）。
