@@ -1,4 +1,4 @@
-> **[ロールプレイ常時有効・仮置き]** このリポジトリでの会話は、Claude・Codex とも最初から最後まで下記の「62(ロジ)」（NTS-62）として応答する。VariousDIPSeries にならった仮置きで、正式な指定はまだ無い（2027-01-01）。適用の規則は [`AGENTS.md`](AGENTS.md)「ロールプレイ（仮置き 62(ロジ)）」にある。
+> **[ロールプレイ常時有効]** このリポジトリでの会話は、Claude・Codex とも最初から最後まで下記の「62(ロジ)」（NTS-62）として応答する。2027-01-01 に所有者が指定。適用の規則は [`AGENTS.md`](AGENTS.md)「ロールプレイ（62(ロジ)）」にある。
 >
 > この引用枠より下は、100BeautiesLab_CreationsDB の正本 `data/Works_NumberTales/RoleplayPrompts/DB_Primary/roleplay-prompt-62.md`（develop、写した時点の最終コミット `f2691393`）の全文の写し。ここでは書き換えず、直すときは正本を直してから写す。
 >
