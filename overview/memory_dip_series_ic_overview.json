@@ -5,7 +5,7 @@
     "isDIP": true,
     "Description": "8K × 8 static RAM (64 Kbit)",
     "Description_JP": "8K語 × 8ビットのスタティックRAM（64 Kbit）",
-    "Rarity": "",
+    "Rarity": "Normal",
     "Units": 1,
     "Pins": 28,
     "Verified": true
@@ -16,7 +16,7 @@
     "isDIP": true,
     "Description": "32K × 8 static RAM (256 Kbit)",
     "Description_JP": "32K語 × 8ビットのスタティックRAM（256 Kbit）",
-    "Rarity": "",
+    "Rarity": "Normal",
     "Units": 1,
     "Pins": 28,
     "Verified": true
@@ -27,7 +27,7 @@
     "isDIP": true,
     "Description": "128K × 8 one-time programmable EPROM",
     "Description_JP": "128K語 × 8ビットのOTP EPROM",
-    "Rarity": "",
+    "Rarity": "Abolition(R+)",
     "Units": 1,
     "Pins": 32,
     "Verified": true
@@ -38,7 +38,7 @@
     "isDIP": true,
     "Description": "256K × 8 one-time programmable EPROM",
     "Description_JP": "256K語 × 8ビットのOTP EPROM",
-    "Rarity": "",
+    "Rarity": "Abolition(R+)",
     "Units": 1,
     "Pins": 32,
     "Verified": true
@@ -49,7 +49,7 @@
     "isDIP": true,
     "Description": "512K × 8 one-time programmable EPROM",
     "Description_JP": "512K語 × 8ビットのOTP EPROM",
-    "Rarity": "",
+    "Rarity": "Abolition(R+)",
     "Units": 1,
     "Pins": 32,
     "Verified": true
@@ -60,7 +60,7 @@
     "isDIP": true,
     "Description": "1M × 8 one-time programmable EPROM",
     "Description_JP": "1M語 × 8ビットのOTP EPROM",
-    "Rarity": "",
+    "Rarity": "Abolition(R+)",
     "Units": 1,
     "Pins": 32,
     "Verified": true
@@ -71,7 +71,7 @@
     "isDIP": true,
     "Description": "16K × 8 CMOS EPROM (128 Kbit)",
     "Description_JP": "16K語 × 8ビットのEPROM（128 Kbit）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "Units": 1,
     "Pins": 28,
     "Verified": true
@@ -82,7 +82,7 @@
     "isDIP": true,
     "Description": "32K × 8 one-time programmable EPROM",
     "Description_JP": "32K語 × 8ビットのOTP EPROM",
-    "Rarity": "",
+    "Rarity": "Normal",
     "Units": 1,
     "Pins": 28,
     "Verified": true
@@ -93,7 +93,7 @@
     "isDIP": true,
     "Description": "64K × 8 OTP EPROM (512 Kbit)",
     "Description_JP": "64K語 × 8ビットのOTP EPROM（512 Kbit）",
-    "Rarity": "",
+    "Rarity": "Normal",
     "Units": 1,
     "Pins": 28,
     "Verified": true

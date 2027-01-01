@@ -95,13 +95,17 @@ def part_page(item, refs):
     if item.get("Variants"):
         page += ["## 完全型番", "", "| 型番 | 外形 | 補足 |", "|---|---|---|"]
         page += [f"| {v['ExactPartNumber']} | {v['Package']} | {v['Note'] or '—'} |" for v in item["Variants"]] + [""]
+    if item.get("Lifecycle"):
+        life = item["Lifecycle"]
+        page += ["## 生産の状態", "", f"**{life['Status']}**　{life['Target']} · 確認日 {life['CheckedOn']}", "", "| 日付 | 文書 | 内容 |", "|---|---|---|"]
+        page += [f"| {e['Date']} | [{e['Document']}]({e['Url']}) | {e['Note']} |" for e in life["Evidence"]] + [""]
     if item.get("Survey"):
         survey = item["Survey"]
         page += ["## 調査メモの記載", "", f"{survey['Origin']}の記載を、{survey['CheckedOn']} 時点のまま写したもの。上の照合とは別に扱う。", "",
                  "| 項目 | 記載 |", "|---|---|"]
         page += [f"| {label} | {survey[key] or '—'} |" for key, label in SURVEY.items()] + [""]
         if item.get("SurveyIssue"):
-            page += [f"**資料と食い違う所**　{item['SurveyIssue']}", ""]
+            page += [f"**資料と食い違う所（資料を正とする）**　{item['SurveyIssue']}", ""]
     return "\n".join(page).rstrip() + "\n"
 
 

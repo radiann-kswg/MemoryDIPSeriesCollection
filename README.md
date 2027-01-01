@@ -29,7 +29,7 @@
 | FRAM（将来の枠） | 0 | 0 |
 | **合計** | **10** | **10** |
 
-全型番の機能と外形を、メーカー資料で照合しました。照合は代表品についての記録で、所持・実機動作・他社製品との互換性は含みません。レア度は全型番が未判定です。
+全型番の機能と外形を、メーカー資料で照合しました。照合は代表品についての記録で、所持・実機動作・他社製品との互換性は含みません。レア度は 9 型番に付いていて、28C64 は未判定です。
 
 ## 型番の読み方
 
@@ -41,7 +41,7 @@
 
 ## 対象にしないもの
 
-74 系の番号を持つ RAM・ROM・FIFO（74x189 など）は 7400SeriesCollection が正本で、ここには登録しません。VariousDIPSeriesCollection のメモリの分類はそちらに残し、同じ番号は相互参照でつなぎます。
+74 系の番号を持つ RAM・ROM・FIFO（74x189 など）は 7400SeriesCollection が正本で、ここには登録しません。VariousDIPSeriesCollection にあった SRAM と EPROM のうち 9 型番（6264・62256・27C010・27C020・27C040・27C080・27C128・27C256・27C512）は、2027-01-01 にここへ移しました。残りの 6116 と HM65728B は VariousDIPSeriesCollection が正本です。
 
 - [VariousDIPSeriesCollection](https://github.com/radiann-kswg/VariousDIPSeriesCollection) … そのほかの DIP IC
 - [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) … 74 系

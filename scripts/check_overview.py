@@ -20,6 +20,9 @@ EXCLUDED = re.compile(r"40[0-9]{2,3}|45[0-9]{2}|(?:MC1|CD)4[0-9]{3}[A-Z]*|74[A-Z
 PRIVATE = re.compile(r"[¥￥$]|[0-9]円|在庫|手持ち|所持|購入|価格|単価")
 
 
+LIFECYCLES = ("現行品", "生産終了", "要再確認")
+
+
 def sort_key(part):
     return (0, int(part), "") if part.isdigit() else (1, 0, part)
 
@@ -53,6 +56,22 @@ def check(items):
                 errors.append(f"{pn} Pins は偶数")
         elif pins is not None:
             errors.append(f"{pn} DIP の無い型番の Pins は null")
+        if "Lifecycle" in item:
+            errors += lifecycle(pn, item["Lifecycle"])
+    return errors
+
+
+def lifecycle(pn, row):
+    """生産の状態は、対象の実型番と、日付・文書・URL のそろった根拠を必ず持つ。"""
+    errors = []
+    if row.get("Status") not in LIFECYCLES or not row.get("Target"):
+        errors.append(f"{pn} Lifecycle の Status と Target を確認")
+    evidence = row.get("Evidence") or []
+    dates = [e.get("Date", "") for e in evidence]
+    if not evidence or dates != sorted(dates) or any(
+            not re.fullmatch(r"\d{4}(-\d{2}-\d{2})?", e.get("Date", "")) or not e.get("Document") or not e.get("Note")
+            or not e.get("Url", "").startswith("https://") for e in evidence):
+        errors.append(f"{pn} Lifecycle の Evidence を確認")
     return errors
 
 

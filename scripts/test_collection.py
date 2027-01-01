@@ -36,6 +36,19 @@ class CollectionTest(unittest.TestCase):
             row[field] = value
             self.assertTrue(check_overview.check(items), (field, value))
 
+    def test_lifecycle(self):
+        good = {"Status": "生産終了", "Target": "X1", "Evidence": [{"Date": "2026-01-01", "Document": "通知", "Note": "終了", "Url": "https://example.com"}]}
+        self.assertEqual(check_overview.lifecycle("X1", good), [])
+        for bad in ({"Status": "終了"}, {"Target": ""}, {"Evidence": []}, {"Evidence": [{**good["Evidence"][0], "Date": "昨年"}]}):
+            self.assertTrue(check_overview.lifecycle("X1", {**good, **bad}), bad)
+
+    def test_rarity_evidence(self):
+        rows = (ROOT / "docs/rarity.md").read_text(encoding="utf-8").splitlines()
+        for item in self.data[0]:
+            found = [row for row in rows if row.startswith(f"| {item['PartNumber']} |")]
+            self.assertEqual(len(found), int(bool(item["Rarity"])), item["PartNumber"])
+            self.assertTrue(all(f"| {item['Rarity']} |" in row for row in found), item["PartNumber"])
+
     def test_verified_needs_source(self):
         records = json.loads((ROOT / SOURCES).read_text(encoding="utf-8"))
         with self.assertRaises(ValueError):

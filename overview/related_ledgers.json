@@ -12,21 +12,11 @@
   },
   {
     "Repository": "https://github.com/radiann-kswg/VariousDIPSeriesCollection",
-    "Role": "汎用 DIP のメモリ（12_memory_storage）。Shared は両方の台帳に載る番号",
+    "Role": "汎用 DIP のうち、ここに移していないメモリ（12_memory_storage）の正本。6264 など 9 型番は 2027-01-01 にこの台帳へ移した",
     "Parts": [
       "6116",
       "HM65728B"
     ],
-    "Shared": [
-      "6264",
-      "62256",
-      "27C010",
-      "27C020",
-      "27C040",
-      "27C080",
-      "27C128",
-      "27C256",
-      "27C512"
-    ]
+    "Shared": []
   }
 ]

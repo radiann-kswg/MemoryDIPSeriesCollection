@@ -28,10 +28,10 @@
 ## 収録と検査
 
 - 対象: SRAM、EEPROM、EPROM、Flash、DRAM など、自作 CPU のプログラムやデータを置く記憶器の DIP IC。
-- 対象外: 74 系の番号を持つ RAM・ROM・FIFO（74x189 など）は 7400SeriesCollection が正本で、ここには登録しない。VariousDIPSeriesCollection のメモリの分類はそちらに残し、同じ番号は相互参照でつなぐ。つながりは `overview/related_ledgers.json` に置く。
+- 対象外: 74 系の番号を持つ RAM・ROM・FIFO（74x189 など）は 7400SeriesCollection が正本で、ここには登録しない。VariousDIPSeriesCollection から移した 9 型番（6264・62256・27C010・27C020・27C040・27C080・27C128・27C256・27C512、2027-01-01 の決定）はここが正本で、6116 と HM65728B は向こうに残る。同じ型番を両方に登録しない。つながりは `overview/related_ledgers.json` に置く。
 - 正本は[マスター](overview/memory_dip_series_ic_overview.json)と[出典](datasheets/memory_dip_sources.json)。1 レコード = 汎用型番 1 つで、完全型番は出典や `Variants` に置き、別のレコードに割らない。
 - `Verified` は、分類・機能・回路数・外形をメーカー資料で確かめた型番だけ `true` にする。所持・実機動作・互換性は判定の対象外。
-- 非 DIP の外形しか無い型番も `isDIP` を `false` にして登録できる。
+- 非 DIP の外形しか無い型番も `isDIP` を `false` にして登録できる。名前と意味は 7400SeriesCollection のマスターと同じ。
 - [照合手順](usage/checklist.md)で資料の版・実型番・外形と該当頁を目視する。信頼度 85% 未満は保留し、確認を依頼する。PDF 本体・図表・本文・頁の画像は公開しない。
 - `usage/index.md`・`usage/parts/`・`overview/categories/`・収集状況は生成物。`python scripts/sync_collection.py --apply` で作り直す。手書きの補足は型番フォルダの `notes.md` に置く。
 - 変更の後に次を通す。

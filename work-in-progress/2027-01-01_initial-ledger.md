@@ -17,7 +17,6 @@
 
 ## 残課題
 
-- レア度の査定（全型番が未判定）。
+- 28C64 のレア度の査定。ほかの 9 型番は [VariousDIPSeriesCollection から移した判定](2027-01-01_moved-from-various.md)。
 - 空の分類（29F 系・24C 系・25 系・DRAM）への追加。
-- VariousDIPSeriesCollection の 27C128・27C512 は機能の欄が空のまま。今回の照合結果を写すかは未決定。
 - README と型番の読み方の図。
