@@ -29,6 +29,11 @@ class CollectionTest(unittest.TestCase):
             self.assertFalse(sync_collection.sync(base, self.data, apply=True))
             self.assertFalse(sync_collection.sync(base, self.data))
 
+    def test_archived_grade(self):
+        items = copy.deepcopy(self.data[0])
+        next(i for i in items if i["isDIP"])["Rarity"] = "Archived(XU)"
+        self.assertEqual(check_overview.check(items), [])
+
     def test_bad_rows_are_rejected(self):
         for field, value in [("PartNumber", "74189"), ("PartNumber", "CD4066"), ("isDIP", None), ("Category", "99_x"), ("Pins", 7), ("Rarity", "Common")]:
             items = copy.deepcopy(self.data[0])
